@@ -1,7 +1,7 @@
-## The MicroPython WebREPL
+# The MicroPython WebREPL
 This is just the short guide. There is a full guide here: https://learn.adafruit.com/micropython-basics-esp8266-webrepl/access-webrepl
 
-# Configuring for access point mode
+## Configuring for access point mode
 1. Download the WebREPL html file to your laptop. Save it for later.
 2. Open *regular* REPL connection to your ESP over the serial port.
 3. Paste this (no paste mode needed) to have the esp board create a WiFi access point you can connect to. If you want the ESP to connect to your own WiFi network, skip to step 3.

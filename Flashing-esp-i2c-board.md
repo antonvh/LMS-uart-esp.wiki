@@ -43,4 +43,4 @@ press ctr-a and the k to exit screen.
 Todo.
 
 [ev3dev]: https://ev3dev.org
-[webrepl]: Configure-webrepl.md
+[webrepl]: Configure-webrepl
