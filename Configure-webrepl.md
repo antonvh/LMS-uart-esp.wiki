@@ -1,5 +1,5 @@
 ## The MicroPython WebREPL
-This is just the short guide. There is a full guide here: [https://learn.adafruit.com/micropython-basics-esp8266-webrepl/access-webrepl]
+This is just the short guide. There is a full guide here: https://learn.adafruit.com/micropython-basics-esp8266-webrepl/access-webrepl
 
 # Configuring for access point mode
 1. Download the WebREPL html file to your laptop. Save it for later.

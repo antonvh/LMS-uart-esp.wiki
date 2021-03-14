@@ -35,7 +35,7 @@ python3 esptool.py --port /dev/tty_ev3-ports\:in1 --baud 460800 write_flash --fl
 ```
 screen /dev/tty_ev3-ports\:in1 115200
 ```
-10. You should get `>>>` if you press enter. Try typing `1+1` (and enter) to see if the esp can do math! Now might be a good time to ![configure the WebREPL][webrepl] for easy access to your ESP.
+10. You should get `>>>` if you press enter. Try typing `1+1` (and enter) to see if the esp can do math! Now might be a good time to [configure the WebREPL][webrepl] for easy access to your ESP.
 
 press ctr-a and the k to exit screen.
 
