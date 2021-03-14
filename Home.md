@@ -1,4 +1,4 @@
-Welcome to the LMS-uart-esp wiki!
+# Welcome to the LMS-uart-esp wiki!
 
 Here's the pinout
 ![LMS-uart-convertor pinout][pinout]
