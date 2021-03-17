@@ -3,7 +3,7 @@
 Hook up a neopixel array where
 
 |ESP8266|LMS-connector-board|Neopixel|
-|-------+-------------------+--------|
+|-------|-------------------|--------|
 |GPIO4 | SDA | Din|
 |      | GND | GND |
 |      | Vin | VCC +5V|
