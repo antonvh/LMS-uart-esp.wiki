@@ -8,7 +8,7 @@ Hook up a neopixel array where
 |      | GND | GND |
 |      | Vin | VCC +5V|
 
-On the ESP8266 use the follwoing code:
+On the ESP8266 use the following code:
 
 ```
 import neopixel,machine
@@ -23,13 +23,18 @@ def neo(v):
     for i,pixel in enumerate(pixels):
         print(i,pixel)
         r,g,b=pixel
-        np[i]=(r,g,b)  # json converts tupple to array, so concert it back.
+        np[i]=(r,g,b)  # json converts tuple to array, so concert it back.
     np.write()
     return 'ok'
 
 u=UartRemote(0)
 u.add_command('neo',neo)
+u.loop()
 ```
+
+The function `neo` drives the neopixels where the argument is a dict with the number of pixels and an array with the rbg values of each pixel. 
+The UartRemote class is instantiated and a command is defined with the `add_command` method, where the function `neo` is mapped on the command string `'neo'`.
+The `u.loop()` command waits for a command to be received through the UART and executes the commmand.
 
 # on the EV3
 
