@@ -8,6 +8,8 @@ Next put the breakout board on top the ESP board. You can not break anything if 
 
 If you power the whole thing on, you can [Connect to WebREPL](Connecting-via-webrepl) and start exploring your board. We suggest you take a look at [the projects we created](https://github.com/antonvh/LMS-uart-esp/tree/main/Projects). 
 
+Please fork this wiki and the code repository. We gladly consider your pull requests.
+
 You can flash your own micropython easily if you have an EV3 brick around. An FTDI cable works too. This is probably not necessary, but [we made a guide](Flashing-esp-i2c-board) anyway. 
 
 Here's the pinout of the convertor board
