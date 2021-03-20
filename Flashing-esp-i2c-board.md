@@ -13,13 +13,8 @@ curl -O -J https://raw.githubusercontent.com/espressif/esptool/master/esptool.py
 curl -O -J https://micropython.org/resources/firmware/esp8266-20210202-v1.14.bin
 
 ```
-3. Enable a serial port. There should be an elegant command line option for this, but using pybricks the easiest. Start pybricks like this: `brickrun -r -- pybricks-micropython`. Then press ctr-E and past the following script:
-```
-from pybricks.iodevices import UARTDevice
-from pybricks.parameters import Port
-uart = UARTDevice(Port.S1,baudrate=115200)
-```
-press ctrl-D twice to execute this script and exit pybricks.
+3. Enable a serial port. The easiest way to do this is to change the port mode via brickman on the screen of your EV3 brick.
+![device browser](images/device-browser.png) ![ports](images/ports-in1.png) ![in1](images/ports-in1.png) ![other uart](images/set-mode.png)
 4. Connect the esp board with the breakt to port 1 of the EV3 brick. Make sure GND on the breakout board (top left) is aligned with GND on the ESP Board.
 5. Put the esp in bootmode by holding the BOOT button while pressing and releasing the RESET button
 6. Erase the esp flash like this:
