@@ -3,7 +3,7 @@ Your WiFi ESP board came flashed and configured with a WebREPL. This means you c
 
 ## Connecting to the WebREPL
 1. Download the WebREPL html file here: https://github.com/micropython/webrepl/archive/master.zip
-2. By default your WiFi ESP generates a WiFi access point. Find it in your wifi networks. (If you have connected your esp-wifi board to your wireless lan, find it's name or ip on your router and skip to step 4. Replace the ip number in the topleft window with the ip of your wifi-esp board.)
+2. By default your WiFi ESP generates a WiFi access point. Find it in your wifi networks. (If you have [connected your esp-wifi board to your wireless lan](Configure-webrepl), find it's name or ip on your router and skip to step 4. Replace the ip number in the topleft window with the ip of your wifi-esp board.)
 3. Change your wifi access point to that of the esp. The password in `micropythoN`
 ![wifi setup](images/Wifi-connect.png)
 4. Open the html file in the zip file you downloaded in step 1.

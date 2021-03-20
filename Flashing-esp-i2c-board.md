@@ -6,7 +6,8 @@ The boards ship flashed, but you can reflash them with your own operating system
 ## EV3 brick and serial port
 Make sure your EV3 brick runs the [latest version ev3dev][ev3dev]. On that website there are very good guides for setting up ev3dev and Visual Studio Code. Use these guides to connect your brick over USB or Bluetooth. Once that is done, open a terminal to your EV3 in VS Code and get started. Make sure you have enabled network sharing on your laptop and created a working internet network connection from the screen of your EV3. You will know that you have an internet connection if your brick shows a valid IP number in the top left of the screen. Guides for Mac and PC are on [ev3dev.org][ev3dev]
 
-1. To open an ssh terminal, right-click your brick in the EV3DEV DEVICE BROWSER in VS Code and select 'open ssh terminal' ![opening an ssh terminal](images/open-ssh-terminal.png)
+1. To open an ssh terminal, right-click your brick in the EV3DEV DEVICE BROWSER in VS Code and select 'open ssh terminal' 
+![opening an ssh terminal](images/open-ssh-terminal.png)
 2. Download esptool.py and a micropython binary to your home directory on the ev3 brick.
 ```
 curl -O -J https://raw.githubusercontent.com/espressif/esptool/master/esptool.py
@@ -14,7 +15,7 @@ curl -O -J https://micropython.org/resources/firmware/esp8266-20210202-v1.14.bin
 
 ```
 3. Enable a serial port. The easiest way to do this is to change the port mode via brickman on the screen of your EV3 brick.
-![device browser](images/device-browser.png) ![ports](images/ports-in1.png) ![in1](images/ports-in1.png) ![other uart](images/set-mode.png)
+![device browser](images/device-browser.png)  ![ports](images/ports-in1.png)  ![mode](images/set-mode.png)  ![other uart](images/other-uart.png)
 4. Connect the esp board with the breakt to port 1 of the EV3 brick. Make sure GND on the breakout board (top left) is aligned with GND on the ESP Board.
 5. Put the esp in bootmode by holding the BOOT button while pressing and releasing the RESET button
 6. Erase the esp flash like this:
