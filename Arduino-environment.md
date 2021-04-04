@@ -23,5 +23,5 @@ Serial1.begin(115200)
 Serial1.println("This is debugging output shown on the second UART on pin GPIO2")
 ``` 
 
-### Thorugh RemoteDebug
+### Through RemoteDebug
 In the MicroPython environment, we use the WebREPL to provide debugging and interactive prototyping. In the Arduino environment non such thing exists. However, the github project (https://github.com/JoaoLopesF/RemoteDebug) a Wifi-based debugging tool is provided. RemoteDebug allows for remote debugging through Telnet or through a [web-based debugging app](https://github.com/JoaoLopesF/RemoteDebugApp).
