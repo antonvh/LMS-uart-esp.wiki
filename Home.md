@@ -5,7 +5,7 @@ Congratulations on getting a wifi-esp board and/or breakout board. The first thi
 
 | OpenMV Uart Converter board | Wifi ESP i2c board | Distance Sensor Breakout board |
 | --- | --- | --- |
-| [![uart coneverter board](images/Breakout.jpg)](Assembling-the-breakout-board) | ![esp bundle](images/Breakout-BUNDLE.jpg) | ![distance sensor breakout](images/Distance-breakout.jpg) |
+| [![uart coneverter board](images/Breakout.jpg)](Assembling-the-converter-board) | [![esp bundle](images/Breakout-BUNDLE.jpg)](Assembling-the-esp-board) | [![distance sensor breakout](images/Distance-breakout.jpg)](Assembling-the-distance-sensor-breakout) |
 
 
 ## Software and libraries
