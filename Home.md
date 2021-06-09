@@ -1,10 +1,13 @@
-# Welcome to the LMS-uart-esp wiki!
+# Welcome to LEGO Breakout wiki!
 
-Congratulations on getting a wifi-esp board and/or breakout board. The wifi-esp board comes flashed with Micropython 1.14 and a WebREPL enabled. 
+## Assembling your boards
+Congratulations on getting a wifi-esp board and/or breakout board. The first thing you should do is solder your breakout board. Click the images below to go to the wiki pages for each breakout board. You will find soldering instructions and pinouts.
 
-The first thing you should do is [soulder your breakout board](Assembling-the-breakout-board) with the pins and ports you want. Be sure to connect the 5v to Vin via a soldering jumper and the 3v3 to Vin in the same way. You can also solder the M1 and M2 jumpers. But be careful when connecting two SPIKE/Robot Inventor hubs once you did that. I'm not sure what will happen.
+| [![uart coneverter board](images/Breakout.jpg)](Assembling-the-breakout-board) | ![esp bundle](Breakout-BUNDLE.jpg) | ![distance sensor breakout](Distance-breakout.jpg)
 
-Next put the breakout board on top the ESP board. You can not break anything if you mount it upside down, but it just won't work. Make sure the grey NXT port is on the same side as the Wifi chip.
+
+## Software and libraries
+The wifi-esp board comes flashed with Micropython 1.14 and a WebREPL enabled.
 
 If you power the whole thing on, you can [Connect to WebREPL](Connecting-via-webrepl) and start exploring your board. We suggest you take a look at [the projects we created](https://github.com/antonvh/LMS-uart-esp/tree/main/Projects). 
 
@@ -12,7 +15,5 @@ Please fork this wiki and the code repository. We gladly consider your pull requ
 
 You can flash your own micropython easily if you have an EV3 brick around. An FTDI cable works too. This is probably not necessary, but [we made a guide](Flashing-esp-i2c-board) anyway. 
 
-Here's the pinout of the convertor board
-![LMS-uart-convertor pinout][pinout]
 
-[pinout]:https://github.com/antonvh/LMS-uart-esp/wiki/images/LMS-uart-pinout.jpg
+
