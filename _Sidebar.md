@@ -1,6 +1,5 @@
 # Overview
-## Introduction
-[Home](https://github.com/antonvh/LMS-uart-esp/wiki)
+## [Home](https://github.com/antonvh/LMS-uart-esp/wiki)
 ## Assembling
 [Assembling the distance sensor breakout](Assembling-the-distance-sensor-breakout)
 
@@ -15,6 +14,10 @@
 [Connecting via webrepl](Connecting-via-webrepl)
 
 [Configure webrepl](Configure-webrepl)
+
+## Software
+
+[Code examples and libraries](https://github.com/antonvh/LMS-uart-esp)
 
 ## Arduino
 [Arduino environment](Arduino-environment)
