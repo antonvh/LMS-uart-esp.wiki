@@ -11,7 +11,7 @@ Make sure your EV3 brick runs the [latest version ev3dev][ev3dev]. On that websi
 2. Download esptool.py and a micropython binary to your home directory on the ev3 brick.
 ```
 curl -O -J https://raw.githubusercontent.com/espressif/esptool/master/esptool.py
-curl -O -J https://micropython.org/resources/firmware/esp8266-20210202-v1.14.bin
+curl -O -J https://micropython.org/resources/firmware/esp8266-20210618-v1.16.bin
 
 ```
 3. Enable a serial port. The easiest way to do this is to change the port mode via brickman on the screen of your EV3 brick.
@@ -24,7 +24,7 @@ python3 esptool.py --port /dev/tty_ev3-ports\:in1  erase_flash
 ```
 7. Put the ESP in boot mode again, like in step 5. The write the flash like this:
 ```
-python3 esptool.py --port /dev/tty_ev3-ports\:in1 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210202-v1.14.bin
+python3 esptool.py --port /dev/tty_ev3-ports\:in1 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210618-v1.16.bin
 ```
 8. Reset the ESP by cycling the power or pressing RESET.
 9. Check if you get the ESP MicroPython REPL over UART:
@@ -35,8 +35,29 @@ screen /dev/tty_ev3-ports\:in1 115200
 
 press ctr-a and the k to exit screen.
 
-## FTDI Cable and Mac/PC
-Todo.
+## FTDI Cable and Mac/PC/Linux
+There is an automated flashing script that does everything here: https://github.com/antonvh/flash-esp
+
+If you want to do it manually, this is what you type in the terminal:
+```
+pip3 install pyserial
+curl -O -J https://raw.githubusercontent.com/espressif/esptool/master/esptool.py
+curl -O -J https://micropython.org/resources/firmware/esp8266-20210618-v1.16.bin
+python3 esptool.py --port /dev/cu.usbserial-AH0692NU  erase_flash
+```
+Now press reset on the board, while holding the boot button. Note that you should probably change the /dev/ path in the last line, depending on your system.
+
+Then go on:
+```
+python3 esptool.py --port /dev/cu.usbserial-AH0692NU --baud 460800 write_flash --flash_size=detect 0 esp8266-20210618-v1.16.bin
+```
+Press reset again, this time without the boot button pressed.
+Then go on:
+```
+screen /dev/cu.usbserial-AH0692NU
+```
+Hit return until you see >>>. Then: `import webrepl_setup` and follow instructions.
+Press ctrl-a and then k to quit `screen`.
 
 [ev3dev]: https://ev3dev.org
 [webrepl]: Configure-webrepl
