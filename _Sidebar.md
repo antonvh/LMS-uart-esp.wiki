@@ -6,9 +6,9 @@
 [Assembling the converter board](Assembling-the-converter-board)
 [Assembling the esp board](Assembling-the-esp-board)
 ## Flashing
-Flashing esp i2c board(Flashing-esp-i2c-board)
+[Flashing esp i2c board](Flashing-esp-i2c-board)
 ## Webrepl
-Connecting via webrepl(Connecting-via-webrepl)
-Configure webrepl(Configure-webrepl)
+[Connecting via webrepl](Connecting-via-webrepl)
+[Configure webrepl](Configure-webrepl)
 ## Arduino
 [Arduino environment](Arduino-environment)
