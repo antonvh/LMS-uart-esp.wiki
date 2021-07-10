@@ -35,8 +35,10 @@ screen /dev/tty_ev3-ports\:in1 115200
 
 press ctr-a and the k to exit screen.
 
-## FTDI Cable and Mac/PC
-Todo.
+## FTDI Cable and Mac/Windows/Linux
+Using an FTDI USB serial convertor you can flash the ESP8266 with new firmware.
+
+![FTDI FT232 module](images/FTDT232.jpg)
 
 [ev3dev]: https://ev3dev.org
 [webrepl]: Configure-webrepl
