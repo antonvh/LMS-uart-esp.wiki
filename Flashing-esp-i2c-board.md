@@ -41,7 +41,7 @@ Using an FTDI USB serial convertor you can flash the ESP8266 with new firmware.
 
 The new ESP board has a ftdi compatible 'wobble' connector. This allows you to insert the ftdi board without soldering the pins, because due to the friction, the pins will make contact.
 
-<img src="https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266/images/ftdi_esp.jpg" width=50% height=50%>
+<img src="https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266/images/ftdi_esp.jpg" width=75% height=75%>
 
 For the older type of board, you need some jumper wires to connect the `GND`, `+3.3V`, `TX` and `RX`. Note that the tx and rx need to be cross-connected (TX of FTDI to RX of ESP). Also ascertain that the jumper on the FTDO board is placed to the 3.3V pin, as all logic of the ESP8266 is 3.3V.
 
