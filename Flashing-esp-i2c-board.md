@@ -40,5 +40,8 @@ Using an FTDI USB serial convertor you can flash the ESP8266 with new firmware.
 
 ![FTDI FT232 module](images/FTDT232.jpg)
 
+
+![FDTI connected to ESP](images/ftdi_esp.jpg)
+
 [ev3dev]: https://ev3dev.org
 [webrepl]: Configure-webrepl
