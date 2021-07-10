@@ -43,5 +43,7 @@ Using an FTDI USB serial convertor you can flash the ESP8266 with new firmware.
 
 ![FDTI connected to ESP](https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266/images/ftdi_esp.jpg =500x500)
 
+<img src="https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266/images/ftdi_esp.jpg" width=50% height=50%>
+
 [ev3dev]: https://ev3dev.org
 [webrepl]: Configure-webrepl
