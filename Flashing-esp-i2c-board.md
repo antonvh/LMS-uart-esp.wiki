@@ -2,6 +2,8 @@
 
 The boards ship flashed, but you can reflash them with your own operating system or version of Micropython. There are two options: via a Mac or PC with a USB FTDI cable or via an EV3 brick and a serial port. Depending on the hardware you have laying around, choose the best option for you.
 
+## Micropython with integrated UartRemote library 
+For your convenience we compiled a micropython firmware with the [UartRemote](https://github.com/antonvh/LMS-uart-esp/tree/main/Libraries/UartRemote) Library compiled as a frozen module. There is no need to upload the library seperately. The firmware can be found here [micropython_v1.16_uartremote.bin](https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266)
 
 ## EV3 brick and serial port
 Make sure your EV3 brick runs the [latest version ev3dev][ev3dev]. On that website there are very good guides for setting up ev3dev and Visual Studio Code. Use these guides to connect your brick over USB or Bluetooth. Once that is done, open a terminal to your EV3 in VS Code and get started. Make sure you have enabled network sharing on your laptop and created a working internet network connection from the screen of your EV3. You will know that you have an internet connection if your brick shows a valid IP number in the top left of the screen. Guides for Mac and PC are on [ev3dev.org][ev3dev]
@@ -37,11 +39,12 @@ press ctr-a and the k to exit screen.
 
 ## FTDI Cable and Mac/Windows/Linux
 Using an FTDI USB serial convertor you can flash the ESP8266 with new firmware. 
+
 ![FTDI FT232 module](https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266/images/FTDI232.JPG)
 
 The new ESP board has a ftdi compatible 'wobble' connector. This allows you to insert the ftdi board without soldering the pins, because due to the friction, the pins will make contact.
 
-<img src="https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266/images/ftdi_esp.jpg" width=75% height=75%>
+<img src="https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266/images/ftdi_esp.jpg" width=55% height=55%>
 
 For the older type of board, you need some jumper wires to connect the `GND`, `+3.3V`, `TX` and `RX`. Note that the tx and rx need to be cross-connected (TX of FTDI to RX of ESP). Also ascertain that the jumper on the FTDO board is placed to the 3.3V pin, as all logic of the ESP8266 is 3.3V.
 
