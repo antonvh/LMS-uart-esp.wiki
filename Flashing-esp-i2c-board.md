@@ -38,10 +38,10 @@ press ctr-a and the k to exit screen.
 ## FTDI Cable and Mac/Windows/Linux
 Using an FTDI USB serial convertor you can flash the ESP8266 with new firmware.
 
-![FTDI FT232 module](images/FTDT232.jpg)
+![FTDI FT232 module](https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266/images/FTDI232.JPG)
 
 
-![FDTI connected to ESP](images/ftdi_esp.jpg)
+![FDTI connected to ESP](https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266/images/ftdi_esp.jpg =500x500)
 
 [ev3dev]: https://ev3dev.org
 [webrepl]: Configure-webrepl
