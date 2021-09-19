@@ -2,6 +2,8 @@
 
 The boards ship flashed, but you can reflash them with your own operating system or version of Micropython. There are two options: via a Mac or PC with a USB FTDI cable or via an EV3 brick and a serial port. Depending on the hardware you have laying around, choose the best option for you.
 
+## Micropython with integrated UartRemote library 
+For your convenience we compiled a micropython firmware with the [UartRemote](https://github.com/antonvh/LMS-uart-esp/tree/main/Libraries/UartRemote) Library compiled as a frozen module. There is no need to upload the library seperately. The firmware can be found here [micropython_v1.16_uartremote.bin](https://github.com/antonvh/LMS-uart-esp/blob/main/Libraries/UartRemote/MicroPython/ESP8266)
 
 ## EV3 brick and serial port
 Make sure your EV3 brick runs the [latest version ev3dev][ev3dev]. On that website there are very good guides for setting up ev3dev and Visual Studio Code. Use these guides to connect your brick over USB or Bluetooth. Once that is done, open a terminal to your EV3 in VS Code and get started. Make sure you have enabled network sharing on your laptop and created a working internet network connection from the screen of your EV3. You will know that you have an internet connection if your brick shows a valid IP number in the top left of the screen. Guides for Mac and PC are on [ev3dev.org][ev3dev]
@@ -36,7 +38,18 @@ screen /dev/tty_ev3-ports\:in1 115200
 press ctr-a and the k to exit screen.
 
 ## FTDI Cable and Mac/PC/Linux
+Using an FTDI USB serial convertor you can flash the ESP8266 with new firmware. 
+
+![FTDI FT232 module](images/FTDI232.jpeg)
+
+The new ESP board has an FTDI compatible 'wobble' connector. This allows you to insert the FTDI board without soldering the pins because due to the friction, the pins will make contact.
+
+![ftdi connected to esp](images/ftdi_esp.jpeg)
+
+For the older type of board, you need some jumper wires to connect the `GND`, `+3.3V`, `TX` and `RX`. Note that the `TX` and `RX` pins need to be cross-connected (TX of FTDI to RX of ESP and vice versa). Also ascertain that the jumper on the FTDI board is placed to the 3.3V pin, as all logic of the ESP8266 is 3.3V. 5V logic signals will cause damage to the ESP8266 board!
+
 There is an automated flashing script that does everything here: https://github.com/antonvh/flash-esp
+We also have a [esp_flash_config.py](https://github.com/antonvh/LMS-uart-esp/tree/main/Libraries/UartRemote/MicroPython/ESP8266#readme) that will help you flash MicroPython to the ESP board and configure WebREPL and Wifi in MicroPython.
 
 If you want to do it manually, this is what you type in the terminal:
 ```
@@ -58,6 +71,7 @@ screen /dev/cu.usbserial-AH0692NU
 ```
 Hit return until you see >>>. Then: `import webrepl_setup` and follow instructions.
 Press ctrl-a and then k to quit `screen`.
+
 
 [ev3dev]: https://ev3dev.org
 [webrepl]: Configure-webrepl
