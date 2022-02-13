@@ -1,6 +1,6 @@
 # Flashing the LMS-ESP32 board
 
-The latest firmware for this board can be downloaded from here: [firmware_ESP32_ULAB_LVGL_SPIRAM_<timestamp>.bin](https://github.com/antonvh/UartRemote/tree/master/MicroPython/ESP32). This is a version that supports the extra SP-RAM and has the latest UartRemote library integrated in its firmware. Furthermore, the [ulab](https://github.com/v923z/micropython-ulab.git) and [LVGL](https://github.com/lvgl/lv_micropython) libraries are also integrated. The firmware name shows the build timestamp.
+The latest firmware for this board can be downloaded from here: [firmware_ESP32_ULAB_LVGL_SPIRAM_\<timestamp\>.bin](https://github.com/antonvh/UartRemote/tree/master/MicroPython/ESP32). This is a version that supports the extra SP-RAM and has the latest UartRemote library integrated in its firmware. Furthermore, the [ulab](https://github.com/v923z/micropython-ulab.git) and [LVGL](https://github.com/lvgl/lv_micropython) libraries are also integrated. The firmware name shows the build timestamp.
 
 ## Use the flash tool
 Using the integrated USB UART on the ESP32 board, you can easily flash a new firmware version on the board using the ``flash32.py`` scripts in this github: [github.com/antonvh/slah-esp](https://github.com/antonvh/flash-esp).
