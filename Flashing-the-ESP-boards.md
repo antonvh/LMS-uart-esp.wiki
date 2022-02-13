@@ -1,3 +1,10 @@
+# Flashing the LMS-ESP32 board
+
+The latest firmware for this board can be downloaded from thus [Github repository](https://github.com/ste7anste7an/micropython_ulab_lvgl.git). This is a version that supports the extra SP-RAM and has the latest UartRemote library integrated in its firmware. Furthermore, the [ulab](https://github.com/v923z/micropython-ulab.git) and [LVGL](https://github.com/lvgl/lv_micropython) libraries are also integrated. The firmware name shows the build timestamp.
+
+## Use the flash tool
+Using the integrated USB UART on the ESP32 board, you can easily flash a new firmware version on the board using the ``flash32.py`` scripts in this github: [github.com/antonvh/slah-esp](https://github.com/antonvh/flash-esp).
+
 # Flashing the esp-i2c-wifi board
 
 The boards ship flashed, but you can reflash them with your own operating system or version of Micropython. There are two options: via a Mac or PC with a USB FTDI cable or via an EV3 brick and a serial port. Depending on the hardware you have laying around, choose the best option for you.
