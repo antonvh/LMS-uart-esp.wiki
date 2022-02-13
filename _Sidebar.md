@@ -7,7 +7,7 @@
 
 [Assembling the esp board](Assembling-the-esp-board)
 
-## [Flashing the esp boards](Flashing-the-ESP-boards.md)
+## [Flashing the esp boards](Flashing-the-ESP-boards)
 
 [Using EV3](https://github.com/antonvh/LMS-uart-esp/wiki/Flashing-esp-i2c-board#ev3-brick-and-serial-port)
 
