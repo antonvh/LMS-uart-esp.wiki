@@ -11,7 +11,7 @@
 
 ### [Flashing the ESP32 board](https://github.com/antonvh/LMS-uart-esp/wiki/Flashing-the-ESP-boards#flashing-the-lms-esp32-board)
 
-### [Flashing the ESP8266 i2c board][https://github.com/antonvh/LMS-uart-esp/wiki/Flashing-the-ESP-boards#flashing-the-esp-i2c-wifi-board)
+### [Flashing the ESP8266 i2c board](https://github.com/antonvh/LMS-uart-esp/wiki/Flashing-the-ESP-boards#flashing-the-esp-i2c-wifi-board)
 
 [Using EV3](https://github.com/antonvh/LMS-uart-esp/wiki/Flashing-esp-i2c-board#ev3-brick-and-serial-port)
 
