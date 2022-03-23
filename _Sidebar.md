@@ -17,6 +17,8 @@
 
 [Using FDTI on PC/MAC](https://github.com/antonvh/LMS-uart-esp/wiki/Flashing-esp-i2c-board#ftdi-cable-and-macwindowslinux)
 
+## [Troubleshooting your LMS-ESP32 board](Troubeshooting-your-LMS-ESP32-board)
+
 ## Webrepl
 [Connecting via webrepl](Connecting-via-webrepl)
 
