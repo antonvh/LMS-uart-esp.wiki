@@ -16,8 +16,10 @@ from test_lms_esp32 import *
 test_lego_port()
 ```
 
-- connect the RX and TX pin of the 3x2 lego header and press ENTER.
-should result in the following output:
+- connect the RX and TX pin of the 3x2 lego header using a female-female jump cable  as shown below and press ENTER.
+![LEGO_RX_TX](images/test_LEGO_RX_TX.png)
+
+This should result in the following output:
 
 ```
 [*] Connect RX and TX pins of LEGO port.
