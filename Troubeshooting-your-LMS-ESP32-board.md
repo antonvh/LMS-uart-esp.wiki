@@ -18,7 +18,7 @@ test_lego_port()
 
 - connect the RX and TX pin of the 3x2 lego header using a female-female jump cable  as shown below and press ENTER.
 
- <img src="images/test_LEGO_RX_TX.png" width="300" height="300">
+ <img src="images/test_LEGO_RX_TX.png" width="400" height="400">
 
 This should result in the following output:
 
@@ -28,12 +28,12 @@ This should result in the following output:
 [*] Lego port UART OK
 ```
 
-If you do not see the output `b'hello'`, check whether the header pins are properly soldered on the board by checking the connection between the RX pin on the header and GPIO18 on the ESP32 and the TX pin and GPIO19 on the ESP32. See the diagram. If there is no connection, reheat the solder pads on the LEGO connector with a soldering iron.
+If you do not see the output `[*] Lego port UART OK`, check whether the header pins are properly soldered on the board by checking the connection between the RX pin on the header and GPIO18 on the ESP32 and the TX pin and GPIO19 on the ESP32. See the diagram. If there is no connection, reheat the solder pads on the LEGO connector with a soldering iron.
 
 ## I2C port
 
 - Connect an i2c device to the Grove's port
-- start a REPL prompt and perform the follwing commands
+- start a REPL prompt and perform the following commands
 
 ```
 from test_lms_esp32 import *
@@ -66,7 +66,9 @@ you will see the following:
 [*] The corresponsing GPIO pin should be marked as [1].
 [?] Press enter to start.
 ```
-- connect the RX pin of the LEGO port with the GPIO pin you want to test.
+- connect the RX pin of the LEGO port with the GPIO pin you want to test. In the picture below we want to test e.g. GPIO15
+ <img src="images/test_GPIO15.png" width="400" height="400">
+
 - press ENTER
 
 The script will show every 0.5 seconds the state of the GPIO pins in the following scheme:
