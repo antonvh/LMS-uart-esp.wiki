@@ -17,7 +17,7 @@ test_lego_port()
 ```
 
 - connect the RX and TX pin of the 3x2 lego header using a female-female jump cable  as shown below and press ENTER.
-![LEGO_RX_TX](images/test_LEGO_RX_TX.png)
+![LEGO_RX_TX](images/test_LEGO_RX_TX.png | width=300)
 
 This should result in the following output:
 
