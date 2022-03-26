@@ -132,4 +132,6 @@ where the address displayed (in this case 95) should correspond to the i2c addre
 
 The Surface Mount Technology (SMT) assembly has been performed by JLCPCB in China. They usually do a good job, but in rare cases we noticed that some solder pads are not correctly soldered. Usually by re-heating the pad with a solder iron solves the problem.
 
+ <img src="images/lms_esp32_pinout.jpg" width="500" height="500">
+
 We do a quality check on all the connections from the ESP32 to the different headers by performing the `test_lms_esp32.py` program that comes pre-flashed on the board. Furthermore, we check the power supply and the USB port.
