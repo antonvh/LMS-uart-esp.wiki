@@ -1,16 +1,3 @@
-## Pre soldering check
-
-### Power supply / USB port
-- Plug in the USB connector to a PC.
-- Check wether the power LED is lighted
-- Check that a serial port is added to the devices on yout PC
-- Connect to the serial port using a serial monitor (e.g. screen, putty, or thonny), and look for the MicroPython REPL prompt.
-
-### Header connections check
-
-The Surface Mount Technology (SMT) assembly has been performed by JLCPCB in China. They usually do a good job, but in rare cases we noticed that some solder pads are not correctly soldered. Usually by re-heating the pad with a solder iron solves the problem.
-
-We do a quality check on all the connections from the ESP32 to the different headers by performing the `test_lms_esp32.py` program that comes pre-flashed on the board. Furthermore, we check the power supply and the USB port.
 
 ## Check headers connections after soldering
 
@@ -29,8 +16,10 @@ from test_lms_esp32 import *
 test_lego_port()
 ```
 
-- connect the RX and TX pin of the 3x2 lego header and press ENTER.
-should result in the following output:
+- connect the RX and TX pin of the 3x2 lego header using a female-female jump cable  as shown below and press ENTER.
+![LEGO_RX_TX](images/test_LEGO_RX_TX.png)
+
+This should result in the following output:
 
 ```
 [*] Connect RX and TX pins of LEGO port.
@@ -125,3 +114,19 @@ where the address displayed (in this case 95) should correspond to the i2c addre
 
 ## micropohone header
 ## buck converter
+
+## Pre soldering check
+
+### Power supply / USB port
+- Plug in the USB connector to a PC.
+- Check wether the power LED is lighted
+- Check that a serial port is added to the devices on yout PC
+- Connect to the serial port using a serial monitor (e.g. screen, putty, or thonny), and look for the MicroPython REPL prompt.
+
+### Header connections check
+
+![esp32_pinout](images/Espressif_ESP32-WROVER_Pinout.png)
+
+The Surface Mount Technology (SMT) assembly has been performed by JLCPCB in China. They usually do a good job, but in rare cases we noticed that some solder pads are not correctly soldered. Usually by re-heating the pad with a solder iron solves the problem.
+
+We do a quality check on all the connections from the ESP32 to the different headers by performing the `test_lms_esp32.py` program that comes pre-flashed on the board. Furthermore, we check the power supply and the USB port.
