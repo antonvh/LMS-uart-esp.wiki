@@ -9,4 +9,6 @@ Double check these:
 - The orientation of the black 6 pin port. The small opening on the side should face inward.
 - The switch is optional. You can reset via usb or power-cycle.
 
+IMPORTANT NOTE! In the picture below, I did not add solder because I was in a hurry to get it photographed. To be clear: You DO need to solder it.
+
 ![Esp32 wifi board](images/esp32-wifi.jpg)
